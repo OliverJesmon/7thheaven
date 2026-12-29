@@ -300,7 +300,6 @@ const testimonials: TestimonialItem[] = [
   {
     name: 'Delnaaz Irani',
     role: 'Film & TV Shows Actress',
-    company: 'Orbit',
     avatar: 'https://res.cloudinary.com/dzsftowb/image/upload/v1798504230/di.jpg',
     rating: 4,
     content: "I wish you all the very best and keep spreading happiness and sweetness through your cupcakes and delicacies and desserts, and yes, you have to send me 175 cupcakes."
