@@ -5,7 +5,6 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 export type TestimonialItem = {
   name: string
   role: string
-  company: string
   avatar: string
   rating: number
   content: string
